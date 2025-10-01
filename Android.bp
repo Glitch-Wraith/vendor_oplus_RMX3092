@@ -178,27 +178,9 @@ dex_import {
 }
 
 prebuilt_etc_xml {
-	name: "android.hardware.cas@1.2-service",
-	owner: "oplus",
-	src: "proprietary/vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
 	name: "android.hardware.gpu@1.0-service",
 	owner: "oplus",
 	src: "proprietary/vendor/etc/vintf/manifest/android.hardware.gpu@1.0-service.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
-	name: "android.hardware.health@2.1",
-	owner: "oplus",
-	src: "proprietary/vendor/etc/vintf/manifest/android.hardware.health@2.1.xml",
 	filename_from_src: true,
 	sub_dir: "vintf/manifest",
 	soc_specific: true,
@@ -217,15 +199,6 @@ prebuilt_etc_xml {
 	name: "android.hardware.wifi.hostapd",
 	owner: "oplus",
 	src: "proprietary/vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
-	name: "android.hardware.wifi@1.0-service",
-	owner: "oplus",
-	src: "proprietary/vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml",
 	filename_from_src: true,
 	sub_dir: "vintf/manifest",
 	soc_specific: true,
@@ -298,15 +271,6 @@ prebuilt_etc_xml {
 	name: "oplus_wifi_supplicant_device",
 	owner: "oplus",
 	src: "proprietary/vendor/etc/vintf/manifest/oplus_wifi_supplicant_device.xml",
-	filename_from_src: true,
-	sub_dir: "vintf/manifest",
-	soc_specific: true,
-}
-
-prebuilt_etc_xml {
-	name: "power-default",
-	owner: "oplus",
-	src: "proprietary/vendor/etc/vintf/manifest/power-default.xml",
 	filename_from_src: true,
 	sub_dir: "vintf/manifest",
 	soc_specific: true,
